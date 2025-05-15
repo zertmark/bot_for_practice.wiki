@@ -1,1 +1,6 @@
-Welcome to the bot_for_practice wiki!
+# Добро пожаловать на нашу WIKI !
+
+## Таблица содержимого
+1. [Структура приложения](./structure_overall.md)
+1. [Структура приложения](./asdasd.md)
+1. [Структура приложения](./asdasd.md)
