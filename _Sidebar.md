@@ -1,7 +1,7 @@
 ## Таблица содержимого
 1. [**Добро пожаловать**](https://github.com/zertmark/bot_for_practice/wiki/Home#добро-пожаловать-на-нашу-wiki-!)
 1. [**Описание работы**](https://github.com/zertmark/bot_for_practice/wiki/structure_overall#asdasd)
-1. [**Структура приложения**](https://github.com/zertmark/bot_for_practice/wiki/structure_overall#Структура-проекта)
+1. [**Структура приложения**](https://github.com/zertmark/bot_for_practice/wiki/структура#структура-проекта)
 1. [**Классы**](https://github.com/zertmark/bot_for_practice/wiki/классы#структура-классов)
 1. [**Команды**](https://github.com/zertmark/bot_for_practice/wiki/structure_overall#asdasd)
 
