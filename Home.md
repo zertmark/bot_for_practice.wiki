@@ -3,4 +3,4 @@
 ## Таблица содержимого
 1. [[Структура приложения | structure_overall.md]]
 1. [Структура приложения](structure_overall.md#asdasd)
-1. [Структура приложения](./asdasd.md)
+1. [[structure_overall.md]]
