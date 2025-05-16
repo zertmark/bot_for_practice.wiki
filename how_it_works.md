@@ -19,6 +19,7 @@
 
 ### Описание работы приложения:
 #### Диаграмма работы:
+```mermaid 
 sequenceDiagram
     participant User
     participant Bot
@@ -34,3 +35,4 @@ sequenceDiagram
     Excel-->>Bot: report.xlsx
     Bot-->>User: "Продано 5 ед. Остаток: 5"
     Bot-->>User: Отправка файла
+```
